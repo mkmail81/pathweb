@@ -1,0 +1,1 @@
+import{Lb as n,Mb as l,fc as a,jb as t}from"./chunk-RG4QZRCT.js";import"./chunk-DAQOROHW.js";var o=class i{static \u0275fac=function(e){return new(e||i)};static \u0275cmp=t({type:i,selectors:[["app-billing"]],decls:2,vars:0,template:function(e,s){e&1&&(n(0,"p"),a(1,"billing works!"),l())},encapsulation:2})};export{o as BillingPage};

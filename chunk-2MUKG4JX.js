@@ -1,0 +1,1 @@
+import{Lb as r,Mb as p,fc as s,jb as o}from"./chunk-RG4QZRCT.js";import"./chunk-DAQOROHW.js";var i=class t{static \u0275fac=function(e){return new(e||t)};static \u0275cmp=o({type:t,selectors:[["app-report-list"]],decls:2,vars:0,template:function(e,n){e&1&&(r(0,"p"),s(1,"report-list works!"),p())},encapsulation:2})};export{i as ReportListPage};

@@ -1,0 +1,1 @@
+import{ea as e,za as s}from"./chunk-RG4QZRCT.js";var o=class i{visitSource=s(null);selectedVisit=this.visitSource.asReadonly();setVisit(t){this.visitSource.set(t)}clearVisit(){this.visitSource.set(null)}static \u0275fac=function(r){return new(r||i)};static \u0275prov=e({token:i,factory:i.\u0275fac,providedIn:"root"})};export{o as a};

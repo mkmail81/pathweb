@@ -1,0 +1,1 @@
+import{Lb as a,Mb as r,fc as d,jb as t}from"./chunk-RG4QZRCT.js";import"./chunk-DAQOROHW.js";var s=class e{static \u0275fac=function(o){return new(o||e)};static \u0275cmp=t({type:e,selectors:[["app-doctor-dashboard"]],decls:2,vars:0,template:function(o,n){o&1&&(a(0,"p"),d(1,"doctor-dashboard works!"),r())},encapsulation:2})};export{s as DoctorDashboardPage};

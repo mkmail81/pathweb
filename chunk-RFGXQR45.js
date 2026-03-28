@@ -1,0 +1,1 @@
+import"./chunk-DAQOROHW.js";var e=[{path:"",loadComponent:()=>import("./chunk-KXUXQY22.js").then(o=>o.DoctorDashboardPage)},{path:"dashboard",loadComponent:()=>import("./chunk-7ONWNNW7.js").then(o=>o.Dashboard)},{path:"registration",loadComponent:()=>import("./chunk-IAYML3TF.js").then(o=>o.Registration)}];export{e as DOCTOR_ROUTES};

@@ -1,0 +1,1 @@
+import{p as e,q as s}from"./chunk-GH5IRCML.js";var n=s("hospitals"),r=s("pathology"),o=e(r,t=>t.hospitals),i=e(o,t=>t.hospitals),H=e(o,t=>t.loading),S=e(o,t=>t.error),p=e(o,t=>t.selectedHospitalId),d=e(i,p,(t,l)=>{if(l)return t.find(a=>String(a._id)===l)});export{o as a,i as b};
